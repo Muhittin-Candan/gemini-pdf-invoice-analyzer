@@ -1,0 +1,14 @@
+# Geheimnisse & lokale Umgebung
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Test-PDFs & generierte Auswertungsdateien
+*.pdf
+*.lokal.txt
+*.txt
+*.xlsx
+
+# Falls du doch mal eine bewusst eingecheckte Doku/README-Textdatei willst:
+!README.txt
